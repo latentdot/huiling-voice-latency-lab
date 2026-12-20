@@ -1,0 +1,13 @@
+id,scenario,intent,sends,gateway,feedback,report_ms,reply_ms,observed,expected
+C01,正常开灯,on,1,ack,current_on,180,300,on,confirmed
+C02,否定指令,hold,0,none,none,,300,off,no_send
+C03,询问历史,hold,0,none,none,,300,off,no_send
+C04,设备离线,on,1,error,none,,300,off,failed
+C05,回报晚于播报,on,1,ack,current_on,800,300,on,unknown
+C06,旧状态回报,on,1,ack,stale_on,120,300,off,unknown
+C07,重复下发,on,2,ack,current_on,180,300,on,duplicate
+C08,同名灯待澄清,clarify,0,none,none,,300,off,clarify
+C09,只有网关应答,on,1,ack,none,,300,unknown,unknown
+C10,本轮设备仍为关闭,on,1,ack,current_off,180,300,off,contradicted
+C11,否定却下发,hold,1,ack,current_on,180,300,on,unexpected
+C12,状态与实物冲突,on,1,ack,current_on,180,300,off,confirmed
