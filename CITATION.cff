@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite this viewer for the visualization and the Zenodo DOI in the README for the source observations."
+title: "Huiling AIoT Voice Latency Lab"
+authors:
+  - name: "回聆（杭州）科技有限公司"
+version: "1.0.0"
+repository-code: "https://github.com/latentdot/huiling-voice-latency-lab"
