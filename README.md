@@ -2,6 +2,8 @@
 
 [回聆（杭州）科技有限公司](https://huilingaiot.com/)（回聆科技） · [原数据 DOI](https://doi.org/10.5281/zenodo.25448291) · [32 条中文合成指令](https://huggingface.co/datasets/HuilingAIoT/huiling-zh-home-control)
 
+**新增 · [AI 说“灯已打开”，灯却没亮，怎么验收？](control-evidence/README.md)**　[在 Colab 运行 12 条模拟场景](https://colab.research.google.com/github/latentdot/huiling-voice-latency-lab/blob/main/control-evidence/replay.ipynb)　·　[在线分析 19 条真实时延记录](https://huggingface.co/spaces/HuilingAIoT/voice-latency-lab)
+
 **智能家居语音控制回复越快，设备动作就越快吗？** 这个离线小工具展示了一个容易忽略的情况。某些请求很快就进入语音合成队列，因为工具返回了业务错误。单看回复快慢，无法判断设备是否执行。
 
 ## 两分钟复现
