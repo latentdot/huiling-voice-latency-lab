@@ -1,22 +1,3 @@
----
-pretty_name: Huiling Smart Home Control Evidence
-language:
-- zh
-- en
-size_categories:
-- n<1K
-tags:
-- synthetic
-- aiot
-- smart-home
-- voice-control
-configs:
-- config_name: default
-  data_files:
-  - split: test
-    path: evidence.csv
----
-
 # AI 说“灯已打开”，灯却没亮，智能家居语音控制怎么验收？
 
 回聆科技 · 回聆（杭州）科技有限公司 | Huiling AIoT · Smart home control evidence
@@ -24,6 +5,8 @@ configs:
 让样机打开客厅灯，听到“好的”，你会在验收表上打勾吗？先把灯断网，再试一次。如果语音回复完全一样，值得追问的是，系统根据什么判断灯已打开？
 
 本练习用 12 个**合成场景**拆开网关接收、设备状态和实物观察。时间是人为设定的相对毫秒数。这里没有真实用户、硬件性能或线上成功率。AI 辅助构造示例、编写代码和文章，已运行脚本核对输出。
+
+[在线查看 12 行数据](https://huggingface.co/datasets/HuilingAIoT/smart-home-control-evidence) · [Kaggle 英文数据卡](https://www.kaggle.com/datasets/huilingaiot/smart-home-voice-control-12-synthetic-aiot-cases) · [回聆科技官网](https://huilingaiot.com/)
 
 ## 先把播报那一刻能看到的证据圈出来
 
